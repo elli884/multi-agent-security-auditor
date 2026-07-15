@@ -35,6 +35,9 @@ security-auditor = "security_auditor.cli:app"
 requires = ["uv_build>=0.11.23,<0.12.0"]
 build-backend = "uv_build"
 
+[tool.uv.build-backend]
+module-name = "security_auditor"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 asyncio_mode = "auto"
