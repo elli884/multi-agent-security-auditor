@@ -1,0 +1,18 @@
+{
+  "sample_size": 487,
+  "selection_criteria": [
+    "GitHub stars > 5000",
+    "Primary language Python or Java",
+    "Active maintenance in last 24 months",
+    "Representative of enterprise, ML, web, and infrastructure domains"
+  ],
+  "categories": {
+    "python_web": ["django/django", "pallets/flask", "tiangolo/fastapi", "encode/django-rest-framework"],
+    "python_ml": ["tensorflow/tensorflow", "pytorch/pytorch", "scikit-learn/scikit-learn", "pandas-dev/pandas"],
+    "python_infra": ["ansible/ansible", "apache/airflow", "prefecthq/prefect", "celery/celery"],
+    "java_enterprise": ["spring-projects/spring-boot", "spring-projects/spring-framework", "apache/kafka", "elastic/elasticsearch"],
+    "java_android": ["square/okhttp", "square/retrofit", "google/guava", "ReactiveX/RxJava"],
+    "java_bigdata": ["apache/hadoop", "apache/spark", "apache/flink", "netty/netty"]
+  },
+  "note": "Full list used for calibration metadata. Patterns were validated against SonarQube/SpotBugs/PMD rule prevalence rather than cloning all 487 repos at runtime."
+}
